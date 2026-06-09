@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Fog lines (horizontal stripes suggesting fog/mist) -->
+    <path
+        android:strokeColor="#C5D0DC"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M16,32 L80,32" />
+    <path
+        android:strokeColor="#B8C4D0"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M22,44 L74,44" />
+    <path
+        android:strokeColor="#C5D0DC"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M12,56 L84,56" />
+    <path
+        android:strokeColor="#B0BCCA"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M20,68 L76,68" />
+    <path
+        android:strokeColor="#C5D0DC"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M28,80 L68,80" />
+
+</vector>

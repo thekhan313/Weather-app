@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Dark storm cloud -->
+    <path
+        android:fillColor="#5A6A7E"
+        android:pathData="
+            M76,42
+            A18,18 0 0,0 58,24
+            A22,22 0 0,0 20,36
+            A16,16 0 0,0 20,68
+            L76,68
+            A18,18 0 0,0 76,42 Z" />
+
+    <!-- Lightning bolt -->
+    <path
+        android:fillColor="#FFE033"
+        android:pathData="M50,65 L42,80 L49,80 L44,95 L58,76 L51,76 Z" />
+
+    <!-- Rain drops -->
+    <path
+        android:strokeColor="#8BADD4"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M26,72 L23,80" />
+    <path
+        android:strokeColor="#8BADD4"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M68,72 L65,80" />
+    <path
+        android:strokeColor="#8BADD4"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M32,79 L29,87" />
+    <path
+        android:strokeColor="#8BADD4"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M74,79 L71,87" />
+
+</vector>

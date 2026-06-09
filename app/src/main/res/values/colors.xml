@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App theme colors -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Weather App specific colors -->
+    <color name="bg_primary">#0F1624</color>          <!-- Deep navy app background -->
+    <color name="bg_secondary">#172035</color>         <!-- Slightly lighter navy -->
+    <color name="search_bg">#1E2D45</color>           <!-- Search bar background -->
+    <color name="card_forecast_bg">#1A2740</color>    <!-- Forecast card background -->
+
+    <color name="hint_color">#6B7FA0</color>          <!-- Search hint text -->
+    <color name="divider_color">#33FFFFFF</color>     <!-- Semi-transparent white divider -->
+    <color name="error_color">#FF6B6B</color>         <!-- Error message color -->
+
+    <!-- Weather condition gradient colors -->
+    <color name="sunny_start">#FF7043</color>
+    <color name="sunny_end">#FFA726</color>
+    <color name="cloudy_start">#546E7A</color>
+    <color name="cloudy_end">#78909C</color>
+    <color name="rainy_start">#1565C0</color>
+    <color name="rainy_end">#1E88E5</color>
+    <color name="storm_start">#212121</color>
+    <color name="storm_end">#455A64</color>
+    <color name="snow_start">#7986CB</color>
+    <color name="snow_end">#B0BEC5</color>
+    <color name="fog_start">#78909C</color>
+    <color name="fog_end">#B0BEC5</color>
+
+</resources>

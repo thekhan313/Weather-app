@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Sun background -->
+    <path
+        android:fillColor="#FFD000"
+        android:pathData="M54,20
+                          A22,22 0 1,1 54,64
+                          A22,22 0 1,1 54,20 Z" />
+
+    <!-- Sun inner circle (fixed from circle tag to path) -->
+    <path
+        android:fillColor="#FFD000"
+        android:pathData="M54,22
+                          A18,18 0 1,1 54,58
+                          A18,18 0 1,1 54,22 Z" />
+
+    <!-- Cloud -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M82,58
+                          A16,16 0 0,0 66,42
+                          A20,20 0 0,0 34,52
+                          A14,14 0 0,0 34,80
+                          L82,80
+                          A16,16 0 0,0 82,58 Z" />
+
+</vector>

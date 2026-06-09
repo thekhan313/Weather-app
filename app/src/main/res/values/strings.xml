@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Weather</string>
+    <string name="search_hint">Search city…</string>
+    <string name="search_desc">Search</string>
+    <string name="weather_icon_desc">Weather icon</string>
+    <string name="forecast_section_title">5-DAY FORECAST</string>
+    <string name="no_internet">No internet connection. Please check your network.</string>
+    <string name="city_not_found">City not found. Please try again.</string>
+    <string name="api_key_error">Invalid API key. Please update your API key in build.gradle.</string>
+    <string name="loading">Loading…</string>
+    <string name="humidity_label">Humidity</string>
+    <string name="wind_label">Wind</string>
+    <string name="high_label">High</string>
+    <string name="low_label">Low</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

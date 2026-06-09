@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Partial sun outer -->
+    <path
+        android:fillColor="#FFD000"
+        android:pathData="M38,12
+                          A22,22 0 1,1 38,56
+                          A22,22 0 1,1 38,12 Z" />
+
+    <!-- Sun inner circle (fixed from circle tag to path) -->
+    <path
+        android:fillColor="#FFD000"
+        android:pathData="M36,18
+                          A16,16 0 1,1 36,50
+                          A16,16 0 1,1 36,18 Z" />
+
+    <!-- Cloud over sun -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M76,52
+                          A16,16 0 0,0 60,36
+                          A20,20 0 0,0 28,46
+                          A14,14 0 0,0 28,74
+                          L76,74
+                          A16,16 0 0,0 76,52 Z" />
+
+</vector>

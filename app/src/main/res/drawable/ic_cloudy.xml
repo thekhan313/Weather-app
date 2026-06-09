@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Back cloud (lighter) -->
+    <path
+        android:fillColor="#D0D8E8"
+        android:pathData="
+            M72,56
+            A14,14 0 0,0 58,42
+            A18,18 0 0,0 28,50
+            A12,12 0 0,0 28,74
+            L72,74
+            A14,14 0 0,0 72,56 Z" />
+
+    <!-- Front cloud (white) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="
+            M66,62
+            A12,12 0 0,0 54,50
+            A16,16 0 0,0 24,58
+            A10,10 0 0,0 24,78
+            L66,78
+            A12,12 0 0,0 66,62 Z" />
+
+</vector>
